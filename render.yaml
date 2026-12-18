@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: kacis
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python server.py
+    healthCheckPath: /health
+    envVars:
+      - key: GIST_ID
+        sync: false
+      - key: GITHUB_TOKEN
+        sync: false
